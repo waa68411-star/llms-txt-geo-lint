@@ -1,0 +1,9 @@
+# Orchard
+> Orchard documents a small fruit tree catalogue.
+
+Base URL: https://example.org/orchard/
+
+## Guides
+
+- [Planting](planting.md): Choose a site and prepare the soil.
+- [Pruning](pruning.md)

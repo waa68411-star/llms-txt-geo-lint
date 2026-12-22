@@ -1,0 +1,38 @@
+{
+  "name": "llms-txt-geo-lint",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript linter and validator for /llms.txt and JSON-LD AI-search readiness",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "llms-txt-geo-lint": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --coverage",
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@vitest/coverage-v8": "5.1.2",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waa68411-star/llms-txt-geo-lint.git"
+  }
+}
